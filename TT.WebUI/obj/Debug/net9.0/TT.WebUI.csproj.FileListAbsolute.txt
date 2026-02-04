@@ -1,0 +1,6 @@
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\rpswa.dswa.cache.json
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\TT.WebUI.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\TT.WebUI.AssemblyInfoInputs.cache
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\TT.WebUI.AssemblyInfo.cs
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\TT.WebUI.csproj.CoreCompileInputs.cache
+c:\Users\parir\source\repos\TimeTracker\TT.WebUI\obj\Debug\net9.0\TT.WebUI.MvcApplicationPartsAssemblyInfo.cache

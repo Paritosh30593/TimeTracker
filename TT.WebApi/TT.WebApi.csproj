@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+  <!-- Custom target: build Angular before publish -->
+  <Target Name="BuildAngular" BeforeTargets="Publish">
+    <Exec Command="npm ci" WorkingDirectory="..\TT.WebUI" />
+    <Exec Command="npm run build -- --configuration production" WorkingDirectory="..\TT.WebUI" />
+  </Target>
+
+  <!-- Copy dist to wwwroot -->
+  <Target Name="CopyAngularDist" AfterTargets="BuildAngular" BeforeTargets="Publish">
+    <ItemGroup>
+      <AngularDist Include="..\TT.WebUI\dist\**\*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(AngularDist)" DestinationFolder="$(PublishDir)\wwwroot\%(RecursiveDir)" />
+  </Target>
+
+</Project>

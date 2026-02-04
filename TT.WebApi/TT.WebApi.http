@@ -1,0 +1,6 @@
+@TT.WebApi_HostAddress = http://localhost:5126
+
+GET {{TT.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
